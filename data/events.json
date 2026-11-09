@@ -122,26 +122,6 @@
       "description": "10쌍 추첨, 1인 2매. 기대평 작성 후 회차 선택·응모. 11/13 발표. 초등학생 이상, 약 90분. 정상가 1인 20,000원."
     },
     {
-      "id": "place-cecil-20261117",
-      "title": "2026 창작ing 연극 <장소>",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "국립정동극장 세실",
-      "starts_at": "2026-11-17T19:30:00+09:00",
-      "deadline": "2026-11-08T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 40000,
-      "discovered_at": "2026-10-24T07:56:41+09:00",
-      "checked_at": "2026-10-24T07:56:41+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=402204"
-        }
-      ],
-      "description": "10쌍 추첨, 1인 2매. 기대평 작성 후 회차 선택·응모. 11/9 발표. 16세 이상(2010년 12월 31일 출생자까지), 약 110분. 정상가 1인 20,000원."
-    },
-    {
       "id": "melo-ninejin-20261124",
       "title": "멜로에 차질",
       "genre": "연극",
@@ -220,26 +200,6 @@
         }
       ],
       "description": "10쌍 추첨, 1인 2매. 문화포털 기대평 작성 후 회차 선택·응모. 11/12 발표. 12세 이상, 약 100분. 관람연령의 출생연도 표기는 원문 안내를 확인하세요."
-    },
-    {
-      "region": "서울",
-      "tickets_per_person": 2,
-      "value_for_two": null,
-      "discovered_at": "2026-10-29T08:02:06+09:00",
-      "checked_at": "2026-10-29T08:02:06+09:00",
-      "id": "nightshift-yongsan-20261111",
-      "title": "심야근무 시사회",
-      "genre": "영화",
-      "venue": "CGV 용산아이파크몰",
-      "starts_at": "2026-11-11T20:00:00+09:00",
-      "deadline": "2026-11-08T23:59:59+09:00",
-      "sources": [
-        {
-          "name": "씽유",
-          "url": "https://thinkyou.co.kr/mobile/event/7454/"
-        }
-      ],
-      "description": "10명 추첨, 1인 2매. 기대평 응모, 11/9 발표(원문의 요일 표기에 오류가 있어 날짜 기준). 15세 이상, 79분. 휴대폰번호 인증 필수. 당일 19~20시 티켓부스 본인 확인 후 수령. 관람 후 개인 SNS 리뷰 요청. 액막이 부적 굿즈 랜덤 증정."
     },
     {
       "id": "grandfather-artone-20261121",
