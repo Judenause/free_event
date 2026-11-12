@@ -2,86 +2,6 @@
   "updated_at": "2026-11-02T07:59:01+09:00",
   "events": [
     {
-      "id": "eojjeoda-shabondi-20261119",
-      "title": "어쩌다 보니",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "샤봉디씨어터",
-      "starts_at": "2026-11-19T16:30:00+09:00",
-      "deadline": "2026-11-11T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-18T20:56:57+09:00",
-      "checked_at": "2026-10-18T20:56:57+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=388545"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평을 작성하고 원하는 초대 회차를 선택해 응모하세요. 만 13세 이상, 약 100분. 11/12 당첨 발표."
-    },
-    {
-      "id": "eojjeoda-shabondi-20261120",
-      "title": "어쩌다 보니",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "샤봉디씨어터",
-      "starts_at": "2026-11-20T16:30:00+09:00",
-      "deadline": "2026-11-11T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-18T20:56:57+09:00",
-      "checked_at": "2026-10-18T20:56:57+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=388545"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평을 작성하고 원하는 초대 회차를 선택해 응모하세요. 만 13세 이상, 약 100분. 11/12 당첨 발표."
-    },
-    {
-      "id": "eojjeoda-shabondi-20261121",
-      "title": "어쩌다 보니",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "샤봉디씨어터",
-      "starts_at": "2026-11-21T16:30:00+09:00",
-      "deadline": "2026-11-11T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-18T20:56:57+09:00",
-      "checked_at": "2026-10-18T20:56:57+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=388545"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평을 작성하고 원하는 초대 회차를 선택해 응모하세요. 만 13세 이상, 약 100분. 11/12 당첨 발표."
-    },
-    {
-      "id": "eojjeoda-shabondi-20261122",
-      "title": "어쩌다 보니",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "샤봉디씨어터",
-      "starts_at": "2026-11-22T16:30:00+09:00",
-      "deadline": "2026-11-11T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-18T20:56:57+09:00",
-      "checked_at": "2026-10-18T20:56:57+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=388545"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평을 작성하고 원하는 초대 회차를 선택해 응모하세요. 만 13세 이상, 약 100분. 11/12 당첨 발표."
-    },
-    {
       "id": "lee-eunbin-viola-20261123",
       "title": "현악본색 시즌2 – 이은빈 비올라 리사이틀",
       "genre": "클래식",
@@ -180,26 +100,6 @@
         }
       ],
       "description": "5쌍 추첨, 1인 2매. 문화포털 기대평 작성 후 회차 선택·응모. 12/1 발표. 초등학생 이상, 100분. 초대 좌석 등급 미확인으로 2매 가치는 미표기."
-    },
-    {
-      "region": "서울",
-      "tickets_per_person": 2,
-      "value_for_two": null,
-      "discovered_at": "2026-10-29T08:02:06+09:00",
-      "checked_at": "2026-10-29T08:02:06+09:00",
-      "id": "two-scenes-mapo-20261120",
-      "title": "투신 Two Scenes",
-      "genre": "연극",
-      "venue": "마포아트센터 아트홀맥",
-      "starts_at": "2026-11-20T19:30:00+09:00",
-      "deadline": "2026-11-11T23:59:59+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=402346"
-        }
-      ],
-      "description": "10쌍 추첨, 1인 2매. 문화포털 기대평 작성 후 회차 선택·응모. 11/12 발표. 12세 이상, 약 100분. 관람연령의 출생연도 표기는 원문 안내를 확인하세요."
     },
     {
       "id": "grandfather-artone-20261121",
