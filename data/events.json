@@ -22,26 +22,6 @@
       "description": "10쌍 추첨, 1인 2매. 기대평 작성 후 회차 선택·응모. 11/16 발표. 초등학생 이상, 약 70분. 정상가 1인 20,000원."
     },
     {
-      "id": "bach-evening-20261120",
-      "title": "현악본색 시즌2 – 바흐의 저녁",
-      "genre": "클래식",
-      "region": "서울",
-      "venue": "거암아트홀",
-      "starts_at": "2026-11-20T19:30:00+09:00",
-      "deadline": "2026-11-12T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 40000,
-      "discovered_at": "2026-10-19T07:59:06+09:00",
-      "checked_at": "2026-10-19T07:59:06+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=401398"
-        }
-      ],
-      "description": "10쌍 추첨, 1인 2매. 기대평 작성 후 회차 선택·응모. 11/13 발표. 초등학생 이상, 약 90분. 정상가 1인 20,000원."
-    },
-    {
       "id": "melo-ninejin-20261124",
       "title": "멜로에 차질",
       "genre": "연극",
@@ -100,46 +80,6 @@
         }
       ],
       "description": "5쌍 추첨, 1인 2매. 문화포털 기대평 작성 후 회차 선택·응모. 12/1 발표. 초등학생 이상, 100분. 초대 좌석 등급 미확인으로 2매 가치는 미표기."
-    },
-    {
-      "id": "grandfather-artone-20261121",
-      "title": "나와 할아버지",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "예스24아트원 3관",
-      "starts_at": "2026-11-21T17:30:00+09:00",
-      "deadline": "2026-11-12T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 110000,
-      "discovered_at": "2026-10-31T08:01:34+09:00",
-      "checked_at": "2026-10-31T08:01:34+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=397033"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 기대평 작성 후 원하는 회차 선택·응모. 11/13 발표. 만 10세 이상, 100분. 정상가 1인 55,000원."
-    },
-    {
-      "id": "grandfather-artone-20261125",
-      "title": "나와 할아버지",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "예스24아트원 3관",
-      "starts_at": "2026-11-25T20:00:00+09:00",
-      "deadline": "2026-11-12T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 110000,
-      "discovered_at": "2026-10-31T08:01:34+09:00",
-      "checked_at": "2026-10-31T08:01:34+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=397033"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 기대평 작성 후 원하는 회차 선택·응모. 11/13 발표. 만 10세 이상, 100분. 정상가 1인 55,000원."
     }
   ]
 }
