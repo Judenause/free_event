@@ -2,66 +2,6 @@
   "updated_at": "2026-11-02T07:59:01+09:00",
   "events": [
     {
-      "id": "lee-eunbin-viola-20261123",
-      "title": "현악본색 시즌2 – 이은빈 비올라 리사이틀",
-      "genre": "클래식",
-      "region": "서울",
-      "venue": "거암아트홀",
-      "starts_at": "2026-11-23T19:30:00+09:00",
-      "deadline": "2026-11-15T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 40000,
-      "discovered_at": "2026-10-19T07:59:06+09:00",
-      "checked_at": "2026-10-19T07:59:06+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=401933"
-        }
-      ],
-      "description": "10쌍 추첨, 1인 2매. 기대평 작성 후 회차 선택·응모. 11/16 발표. 초등학생 이상, 약 70분. 정상가 1인 20,000원."
-    },
-    {
-      "id": "melo-ninejin-20261124",
-      "title": "멜로에 차질",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "나인진홀 2관 (B1층)",
-      "starts_at": "2026-11-24T14:40:00+09:00",
-      "deadline": "2026-11-15T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-27T08:01:15+09:00",
-      "checked_at": "2026-10-27T08:01:15+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=387747"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평 작성 후 원하는 초대 회차를 선택해 응모. 11/16 발표. 14세 이상, 85분. 정상가 1인 50,000원. 일반 공연시간과 다를 수 있으므로 초대 회차의 시간을 확인하세요."
-    },
-    {
-      "id": "melo-ninejin-20261129",
-      "title": "멜로에 차질",
-      "genre": "연극",
-      "region": "서울",
-      "venue": "나인진홀 2관 (B1층)",
-      "starts_at": "2026-11-29T17:30:00+09:00",
-      "deadline": "2026-11-15T23:59:59+09:00",
-      "tickets_per_person": 2,
-      "value_for_two": 100000,
-      "discovered_at": "2026-10-27T08:01:15+09:00",
-      "checked_at": "2026-10-27T08:01:15+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=387747"
-        }
-      ],
-      "description": "이 회차 5쌍 추첨, 1인 2매. 문화포털에서 기대평 작성 후 원하는 초대 회차를 선택해 응모. 11/16 발표. 14세 이상, 85분. 정상가 1인 50,000원. 일반 공연시간과 다를 수 있으므로 초대 회차의 시간을 확인하세요."
-    },
-    {
       "region": "서울",
       "tickets_per_person": 2,
       "value_for_two": null,
