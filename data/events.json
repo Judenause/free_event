@@ -1,25 +1,4 @@
 {
   "updated_at": "2026-11-02T07:59:01+09:00",
-  "events": [
-    {
-      "region": "서울",
-      "tickets_per_person": 2,
-      "value_for_two": null,
-      "discovered_at": "2026-10-29T08:02:06+09:00",
-      "checked_at": "2026-10-29T08:02:06+09:00",
-      "id": "dajeong-national-20261217",
-      "title": "다정히 세상을 누리면",
-      "genre": "연극",
-      "venue": "국립극장 달오름극장",
-      "starts_at": "2026-12-17T19:30:00+09:00",
-      "deadline": "2026-11-30T23:59:59+09:00",
-      "sources": [
-        {
-          "name": "문화포털",
-          "url": "https://www.culture.go.kr/portal/cltInfo/oneCltInfo/oneCltInfoView.do?menuNo=200010&pblprfrSn=402020"
-        }
-      ],
-      "description": "5쌍 추첨, 1인 2매. 문화포털 기대평 작성 후 회차 선택·응모. 12/1 발표. 초등학생 이상, 100분. 초대 좌석 등급 미확인으로 2매 가치는 미표기."
-    }
-  ]
+  "events": []
 }
